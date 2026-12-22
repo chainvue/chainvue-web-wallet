@@ -51,7 +51,7 @@ jobs:
       tag: ${{ steps.rp.outputs.tag_name }}
     steps:
       # googleapis/release-please-action v5.0.0
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc
         id: rp
         with:
           config-file: release-please-config.json
